@@ -12,7 +12,6 @@ body {
   flex-direction: column;
 }
 
-/* NAVBAR */
 .navbar {
   display: flex;
   justify-content: space-between;
@@ -23,7 +22,6 @@ body {
   font-weight: bold;
 }
 
-/* LOGOUT BUTTON */
 .logout {
   background-color: white;
   color: #1877f2;
@@ -38,7 +36,6 @@ body {
   background-color: #e4e6eb;
 }
 
-/* POST FORM */
 .post-form {
   display: flex;
   justify-content: center;
@@ -68,7 +65,6 @@ body {
   background-color: #0f5ed7;
 }
 
-/* POSTS */
 .post-container {
   flex-grow: 1;
   overflow-y: auto;
@@ -76,7 +72,6 @@ body {
   margin: 20px auto;
 }
 
-/* CARD */
 .post-card {
   background-color: white;
   padding: 15px;
@@ -85,7 +80,6 @@ body {
   margin-bottom: 15px;
 }
 
-/* HEADER */
 .post-header {
   display: flex;
   justify-content: space-between;
@@ -97,14 +91,12 @@ body {
   color: #1877f2;
 }
 
-/* CONTENT */
 .post-content {
   padding: 10px 0;
   font-size: 14px;
   line-height: 1.5;
 }
 
-/* DATE */
 .post-date {
   color: gray;
   font-size: 12px;
