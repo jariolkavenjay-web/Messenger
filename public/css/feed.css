@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f0f2f5;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1877f2;
+  color: white;
+  padding: 12px 20px;
+  font-weight: bold;
+}
+
+/* LOGOUT BUTTON */
+.logout {
+  background-color: white;
+  color: #1877f2;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logout:hover {
+  background-color: #e4e6eb;
+}
+
+/* POST FORM */
+.post-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.post-form textarea {
+  width: 60%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  resize: none;
+}
+
+.post-form button {
+  padding: 10px 15px;
+  background-color: #1877f2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.post-form button:hover {
+  background-color: #0f5ed7;
+}
+
+/* POSTS */
+.post-container {
+  flex-grow: 1;
+  overflow-y: auto;
+  width: 60%;
+  margin: 20px auto;
+}
+
+/* CARD */
+.post-card {
+  background-color: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 15px;
+}
+
+/* HEADER */
+.post-header {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 8px;
+}
+
+.post-header b {
+  color: #1877f2;
+}
+
+/* CONTENT */
+.post-content {
+  padding: 10px 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* DATE */
+.post-date {
+  color: gray;
+  font-size: 12px;
+}

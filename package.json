@@ -1,0 +1,21 @@
+{
+  "name": "messenger",
+  "version": "1.0.0",
+  "description": "this is a simple social media platform.",
+  "keywords": [
+    "social",
+    "media",
+    "message",
+    "interaction"
+  ],
+  "license": "ISC",
+  "author": "Kaven Jariol and Reanna Regodon",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
